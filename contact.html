@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Gifts Shop demo gifting studio in Bengaluru, India via form, email, or WhatsApp.">
+  <title>Contact Us — Gifts Shop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="contact">
+  <div id="app-header"></div>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a> <span>/</span> <span>Contact Us</span>
+        </nav>
+        <h1>Contact Us</h1>
+        <p>Questions about custom hampers, bulk corporate gifting, or demo orders? Reach our fictional studio team.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2" style="align-items:start;">
+        <div class="panel-card">
+          <span class="eyebrow">Fictional Demo Studio</span>
+          <h2 style="font-size:1.85rem;margin-bottom:0.85rem;">Gifts Shop Concierge</h2>
+          <p style="color:var(--color-text-muted);margin-bottom:1.35rem;">
+            All contact details below are fictional demo placeholders created for demonstration purposes only.
+          </p>
+          <div style="display:grid;gap:1rem;">
+            <div>
+              <strong style="color:var(--color-primary);display:block;">Demo Studio Address</strong>
+              <span style="color:var(--color-text-muted);">42 Champagne Arcade, 100 Feet Road, Indiranagar, Bengaluru 560038, Karnataka, India</span>
+            </div>
+            <div>
+              <strong style="color:var(--color-primary);display:block;">Demo Phone &amp; WhatsApp</strong>
+              <span style="color:var(--color-text-muted);">+91 98765 00000 (Fictional Demo Number)</span>
+            </div>
+            <div>
+              <strong style="color:var(--color-primary);display:block;">Demo Email</strong>
+              <span style="color:var(--color-text-muted);">hello@giftsshop-demo.in</span>
+            </div>
+            <div>
+              <strong style="color:var(--color-primary);display:block;">Studio Hours</strong>
+              <span style="color:var(--color-text-muted);">Monday – Saturday, 10:00 AM – 7:00 PM IST</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="panel-card" id="contact-demo-form" novalidate>
+          <span class="eyebrow">Send a Demo Message</span>
+          <h2 style="font-size:1.85rem;margin-bottom:1rem;">Write to Us</h2>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="contact-name">Your Name *</label>
+              <input id="contact-name" type="text" class="form-control" required placeholder="e.g., Kabir Joshi">
+            </div>
+            <div class="form-field">
+              <label for="contact-email">Email Address *</label>
+              <input id="contact-email" type="email" class="form-control" required placeholder="kabir@demo-mail.in">
+            </div>
+            <div class="form-field form-field--full">
+              <label for="contact-subject">Occasion / Subject</label>
+              <input id="contact-subject" type="text" class="form-control" placeholder="e.g., Custom Anniversary Hamper">
+            </div>
+            <div class="form-field form-field--full">
+              <label for="contact-message">Message *</label>
+              <textarea id="contact-message" class="form-control" rows="4" required placeholder="Tell us about your gifting inquiry..."></textarea>
+            </div>
+          </div>
+          <p id="contact-form-feedback" class="form-feedback" aria-live="polite"></p>
+          <button type="submit" class="btn btn--primary" style="margin-top:1rem;">Send Demo Inquiry</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="app-footer"></div>
+
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/storage.js" defer></script>
+  <script src="assets/js/components.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

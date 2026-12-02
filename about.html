@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about Gifts Shop, our fictional India-based gifting studio, signature packaging, and philosophy.">
+  <title>About Us — Gifts Shop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="about">
+  <div id="app-header"></div>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a> <span>/</span> <span>About Us</span>
+        </nav>
+        <h1>About Gifts Shop</h1>
+        <p>A fictional Indian e-commerce gifting studio celebrating thoughtful craftsmanship and unforgettable unboxing.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2" style="align-items:center;">
+        <div>
+          <span class="eyebrow">Our Demo Story</span>
+          <h2 class="section-title" style="margin-bottom:0.85rem;">Crafted for Meaningful Celebrations</h2>
+          <p style="color:var(--color-text-muted);margin-bottom:1rem;">
+            Gifts Shop was envisioned as a boutique gifting destination in India where timeless keepsakes meet effortless presentation. From milestone birthdays and weddings to Diwali hampers and corporate milestones, every item in our fictional catalog is paired with signature Royal Plum &amp; Champagne Gold wrapping.
+          </p>
+          <p style="color:var(--color-text-muted);margin-bottom:1.5rem;">
+            This website is a complete front-end demonstration built with pure HTML5, CSS3, and Vanilla JavaScript—featuring live filtering, LocalStorage persistence for cart and wishlist, and a simulated checkout workflow.
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+            <a href="shop.html" class="btn btn--primary">Explore the Catalog</a>
+            <a href="contact.html" class="btn btn--outline">Get in Touch</a>
+          </div>
+        </div>
+        <div class="media-frame" style="border-radius:var(--radius-lg);aspect-ratio:4/3;box-shadow:var(--shadow-md);">
+          <img src="assets/images/gift-packaging.webp" alt="Gifts Shop Signature Gift Wrapping" onerror="this.closest('.media-frame').classList.add('is-broken')">
+          <div class="media-frame__fallback" aria-hidden="true"><span>Gifts Shop Studio</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow">Studio Pillars</span>
+          <h2 class="section-title">What Defines Gifts Shop</h2>
+        </div>
+        <div class="grid-3">
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">✦</div>
+            <h3>Bespoke Personalization</h3>
+            <p>Custom monogrammed mugs, laser-engraved brass frames, and embroidered velvet cushions tailored with recipient names and dates.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">🎁</div>
+            <h3>Signature Presentation</h3>
+            <p>Rigid Royal Plum boxes, satin champagne ribbons, and wax-sealed notes ensure every gift is presentation-ready.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">🇮🇳</div>
+            <h3>Designed for Indian Occasions</h3>
+            <p>Thoughtfully curated for Diwali, Rakhi, weddings, anniversaries, birthdays, and executive gifting across India.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="app-footer"></div>
+
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/storage.js" defer></script>
+  <script src="assets/js/components.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

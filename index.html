@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gifts Shop — A fictional Indian gift store demo featuring curated birthday, anniversary, wedding, festive, corporate, and personalized gift collections.">
+  <title>Gifts Shop — Make Every Moment Special</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="home">
+  <div id="app-header"></div>
+
+  <main>
+    <!-- 1. Hero Banner -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-pill">Curated Gifting Studio · India Demo</span>
+          <h1 class="hero-title">Make Every <span>Moment Special</span></h1>
+          <p class="hero-desc">
+            Discover handcrafted gift hampers, personalized keepsakes, artisanal home decor, and celebratory boxes wrapped in signature Royal Plum &amp; Champagne Gold presentation.
+          </p>
+          <div class="hero-cta">
+            <a href="shop.html" class="btn btn--primary">Shop Now</a>
+            <a href="#occasions" class="btn btn--outline">Explore Gifts</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <strong>16+</strong>
+              <span>Curated Demo Gifts</span>
+            </div>
+            <div class="hero-stat">
+              <strong>6</strong>
+              <span>Celebration Occasions</span>
+            </div>
+            <div class="hero-stat">
+              <strong>100%</strong>
+              <span>Signature Wrapping</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="media-frame hero-visual__frame">
+            <img src="assets/images/hero-gift-banner.webp" alt="Gifts Shop Luxury Gifting Collection" loading="eager" onerror="this.closest('.media-frame').classList.add('is-broken')">
+            <div class="media-frame__fallback" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/></svg>
+              <span>Make Every Moment Special</span>
+            </div>
+          </div>
+          <div class="hero-visual__badge">
+            <div class="hero-visual__badge-icon" aria-hidden="true">✦</div>
+            <div>
+              <strong>Wax-Sealed &amp; Satin Wrapped</strong>
+              <span>Complimentary demo gift card with every box</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Shop by Occasion -->
+    <section class="section section--tint" id="occasions">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Celebrate Thoughtfully</span>
+            <h2 class="section-title">Shop by Occasion</h2>
+            <p class="section-subtitle">From milestone birthdays and silver anniversaries to festive Diwali hampers and corporate appreciation.</p>
+          </div>
+          <a href="categories.html" class="btn btn--outline btn--sm">View All Occasions</a>
+        </div>
+        <div class="grid-6" id="home-occasions-grid"></div>
+      </div>
+    </section>
+
+    <!-- 3. Popular Gift Categories -->
+    <section class="section" id="popular-categories">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Curated Aisles</span>
+            <h2 class="section-title">Popular Gift Categories</h2>
+            <p class="section-subtitle">Explore six signature departments designed for effortless gifting across every taste and budget.</p>
+          </div>
+          <a href="shop.html" class="btn btn--outline btn--sm">Browse Full Catalog</a>
+        </div>
+        <div class="grid-6" id="home-categories-grid"></div>
+      </div>
+    </section>
+
+    <!-- 4. Bestselling Gifts -->
+    <section class="section section--tint" id="bestsellers">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Most Loved</span>
+            <h2 class="section-title">Bestselling Gifts</h2>
+            <p class="section-subtitle">Our highest-rated demo keepsakes, gourmet hampers, and personalized classics.</p>
+          </div>
+          <a href="shop.html?filter=bestseller" class="btn btn--primary btn--sm">Shop All Bestsellers</a>
+        </div>
+        <div class="grid-4" id="home-bestsellers-grid"></div>
+      </div>
+    </section>
+
+    <!-- 5. Personalized Gift Collection -->
+    <section class="section" id="personalized">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Made Just for Them</span>
+            <h2 class="section-title">Personalized Gift Collection</h2>
+            <p class="section-subtitle">Customized mugs, engraved photo frames, brass desk accessories, and velvet embroidered cushions.</p>
+          </div>
+          <a href="shop.html?category=personalized" class="btn btn--outline btn--sm">Explore Personalized</a>
+        </div>
+        <div class="grid-4" id="home-personalized-grid"></div>
+      </div>
+    </section>
+
+    <!-- 6. Special Gift Hampers -->
+    <section class="section section--tint" id="hampers">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Grand Presentations</span>
+            <h2 class="section-title">Special Gift Hampers</h2>
+            <p class="section-subtitle">Premium gift boxes, artisan Belgian chocolate hampers, and grand festive celebration baskets.</p>
+          </div>
+          <a href="shop.html?category=gift-hampers" class="btn btn--outline btn--sm">Explore Hampers</a>
+        </div>
+        <div class="grid-4" id="home-hampers-grid"></div>
+      </div>
+    </section>
+
+    <!-- 7. Promotional Banner -->
+    <section class="section">
+      <div class="container">
+        <div class="promo-banner">
+          <div>
+            <span class="eyebrow">Limited Demo Privilege</span>
+            <h2>Find the Perfect Gift for Every Occasion</h2>
+            <p>
+              Pair any personalized keepsake with our signature wax-sealed plum keepsake box. Test our shopping cart promo experience right inside this demo store.
+            </p>
+            <a href="shop.html" class="btn btn--gold">Explore Collection</a>
+          </div>
+          <div class="promo-banner__card">
+            <span class="eyebrow" style="margin-bottom:0.3rem;">Demo Voucher Code</span>
+            <h3 style="font-size:1.55rem;margin-bottom:0.35rem;">Enjoy 10% Demo Privilege</h3>
+            <p style="font-size:0.9rem;margin-bottom:0.5rem;">Apply this demo code inside your Shopping Cart to preview instant savings.</p>
+            <div class="promo-code-box">CODE: PLUM10</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Why Choose Us -->
+    <section class="section section--tint" id="why-choose-us">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow">The Gifts Shop Promise</span>
+          <h2 class="section-title">Why Choose Us</h2>
+          <p class="section-subtitle">Every detail—from curating artisanal pieces to tying the final champagne ribbon—is crafted to delight.</p>
+        </div>
+
+        <div class="grid-4" style="margin-bottom:2rem;">
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">✦</div>
+            <h3>Thoughtful Gift Selection</h3>
+            <p>Handpicked gifts spanning personalized keepsakes, luxury watches, soft plush toys, and Indian festive decor.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">🎀</div>
+            <h3>Attractive Packaging</h3>
+            <p>Presented in sturdy Royal Plum keepsake boxes with champagne-gold ribbons and custom greeting cards.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">⚡</div>
+            <h3>Easy Ordering</h3>
+            <p>Seamless filtering, quick view, LocalStorage wishlist &amp; cart persistence, and an effortless demo checkout.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">🚚</div>
+            <h3>Demo Delivery Information</h3>
+            <p>Showcasing 3–5 day pan-India standard delivery and free shipping highlights on demo carts above ₹1,499.</p>
+          </article>
+        </div>
+
+        <div class="panel-card grid-2" style="align-items:center;padding:clamp(1.25rem,3vw,2rem);">
+          <div class="media-frame" style="border-radius:var(--radius-md);aspect-ratio:16/10;">
+            <img src="assets/images/gift-packaging.webp" alt="Gifts Shop Signature Packaging" loading="lazy" onerror="this.closest('.media-frame').classList.add('is-broken')">
+            <div class="media-frame__fallback" aria-hidden="true"><span>Signature Royal Plum Packaging</span></div>
+          </div>
+          <div>
+            <span class="eyebrow">Unboxing Experience</span>
+            <h3 style="font-size:clamp(1.6rem,2.6vw,2.2rem);margin-bottom:0.65rem;">Wrapped Ready to Present</h3>
+            <p style="color:var(--color-text-muted);margin-bottom:1.15rem;">
+              No extra wrapping paper needed. Every Gifts Shop box arrives cushioned in butter paper, tied with satin ribbon, and accompanied by a customizable message card.
+            </p>
+            <a href="about.html" class="btn btn--outline btn--sm">Read Our Demo Story</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Customer Testimonials -->
+    <section class="section" id="testimonials">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow">Fictional Demo Stories</span>
+          <h2 class="section-title">What Gift Givers Say</h2>
+          <p class="section-subtitle">Illustrative customer reviews showcasing the joy of thoughtful gifting across India.</p>
+        </div>
+        <div class="grid-3" id="home-testimonials-grid"></div>
+      </div>
+    </section>
+
+    <!-- 10. Newsletter Subscription -->
+    <section class="section section--tint" id="newsletter">
+      <div class="container">
+        <div class="newsletter-box">
+          <div>
+            <span class="eyebrow">Stay Inspired</span>
+            <h2 class="section-title" style="font-size:clamp(1.75rem,3vw,2.4rem);">Join the Gifts Shop Journal</h2>
+            <p class="section-subtitle">Receive seasonal gifting guides, Diwali hamper previews, and demo promo codes in this interactive preview.</p>
+          </div>
+          <div>
+            <form class="newsletter-form js-newsletter-form" novalidate>
+              <label for="home-newsletter-email" class="sr-only">Email address</label>
+              <input id="home-newsletter-email" type="email" placeholder="Enter your demo email address" required>
+              <button type="submit" class="btn btn--primary">Subscribe</button>
+            </form>
+            <p class="form-feedback js-newsletter-feedback" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. FAQ Section -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow">Helpful Answers</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">Quick answers on personalization, packaging, demo checkout, and pan-India delivery.</p>
+        </div>
+        <div class="faq-list" id="home-faq-list"></div>
+        <div style="text-align:center;margin-top:1.75rem;">
+          <a href="faq.html" class="btn btn--outline btn--sm">View Full FAQ Page</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="app-footer"></div>
+
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/storage.js" defer></script>
+  <script src="assets/js/components.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

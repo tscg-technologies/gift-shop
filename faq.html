@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Frequently asked questions about Gifts Shop demo store, packaging, personalization, and delivery.">
+  <title>FAQ — Gifts Shop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="faq">
+  <div id="app-header"></div>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a> <span>/</span> <span>FAQ</span>
+        </nav>
+        <h1>Frequently Asked Questions</h1>
+        <p>Everything you need to know about our fictional Indian gifting showcase, packaging, and browser-saved cart.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div style="max-width:860px;margin-inline:auto;margin-bottom:1.5rem;">
+          <div class="shop-search-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <label for="faq-search-input" class="sr-only">Filter FAQ questions</label>
+            <input type="search" id="faq-search-input" placeholder="Search questions (e.g., personalization, packaging, delivery)...">
+          </div>
+        </div>
+
+        <div class="faq-list" id="faq-page-list"></div>
+
+        <div style="text-align:center;margin-top:2.25rem;">
+          <p style="color:var(--color-text-muted);margin-bottom:0.85rem;">Still have a demo question?</p>
+          <a href="contact.html" class="btn btn--primary">Contact Demo Studio</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="app-footer"></div>
+
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/storage.js" defer></script>
+  <script src="assets/js/components.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>
